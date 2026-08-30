@@ -1,0 +1,2 @@
+This program encrypts a file using the RC4 encryption method. It takes the first 10 bytes of the file as the key and saves the key in key.txt. The program then encrypts the file data and saves the encrypted data back into file.txt. The decryptor uses the key from key.txt to decrypt the file and return the original data.
+
